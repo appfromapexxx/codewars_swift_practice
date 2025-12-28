@@ -1,0 +1,16 @@
+# Swift
+.build/
+Packages/
+Package.pins
+Package.resolved
+.DS_Store
+
+# Xcode
+build/
+DerivedData/
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+
+# Artifacts
+.gemini/
